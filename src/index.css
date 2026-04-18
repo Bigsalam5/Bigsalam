@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --color-secondary: #00e0ff;
+  --color-tertiary-container: #ff005c;
+  --color-primary-dim: #bb00fc;
+  --color-on-tertiary-container: #000000;
+  --color-secondary-fixed-dim: #00d7f4;
+  --color-surface-container-low: #131319;
+  --color-primary-fixed-dim: #d061ff;
+  --color-tertiary: #ff6e85;
+  --color-on-primary: #4f006d;
+  --color-outline: #76747b;
+  --color-error: #ff6e84;
+  --color-secondary-container: #006877;
+  --color-on-error-container: #ffb2b9;
+  --color-surface-tint: #df8eff;
+  --color-on-tertiary-fixed: #39000e;
+  --color-error-container: #a70138;
+  --color-inverse-primary: #9a00d0;
+  --color-on-background: #f9f5fd;
+  --color-inverse-surface: #fcf8ff;
+  --color-surface-container-highest: #25252d;
+  --color-secondary-dim: #00d1ee;
+  --color-on-secondary-fixed-variant: #005966;
+  --color-on-surface-variant: #acaab1;
+  --color-on-secondary-container: #eafbff;
+  --color-outline-variant: #48474d;
+  --color-secondary-fixed: #50e3ff;
+  --color-surface: #0e0e13;
+  --color-on-primary-container: #3d0055;
+  --color-on-secondary-fixed: #003a43;
+  --color-surface-container-lowest: #000000;
+  --color-surface-container-high: #1f1f26;
+  --color-on-tertiary: #480014;
+  --color-primary-container: #d878ff;
+  --color-on-primary-fixed-variant: #4b0068;
+  --color-primary: #df8eff;
+  --color-surface-dim: #0e0e13;
+  --color-tertiary-fixed-dim: #ff788d;
+  --color-surface-bright: #2c2b33;
+  --color-on-primary-fixed: #000000;
+  --color-on-secondary: #004b57;
+  --color-tertiary-fixed: #ff909e;
+  --color-surface-container: #19191f;
+  --color-on-surface: #f9f5fd;
+  --color-on-error: #490013;
+  --color-on-tertiary-fixed-variant: #780027;
+  --color-tertiary-dim: #e70053;
+  --color-inverse-on-surface: #55545b;
+  --color-error-dim: #d73357;
+  --color-primary-fixed: #d878ff;
+  --color-surface-variant: #25252d;
+  --color-background: #0e0e13;
+
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+
+  --radius-default: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 9999px;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary;
+  }
+}
+
+@layer utilities {
+  .kinetic-gradient {
+    background: linear-gradient(135deg, #df8eff 0%, #d878ff 100%);
+  }
+  .hero-mask {
+    mask-image: linear-gradient(to right, black 60%, transparent 100%);
+  }
+  .poster-shroud {
+    background: linear-gradient(to top, #000000 0%, transparent 40%);
+  }
+  .cinematic-shadow {
+    box-shadow: 0 0 40px rgba(187, 0, 252, 0.08);
+  }
+  .video-gradient {
+    background: linear-gradient(0deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.4) 40%, rgba(0,0,0,0) 100%);
+  }
+  .glass-effect {
+    backdrop-filter: blur(24px);
+    background-color: rgba(0, 0, 0, 0.6);
+  }
+}
